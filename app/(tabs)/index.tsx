@@ -20,7 +20,7 @@
         let location = await Location.getCurrentPositionAsync({});
         return location.coords;
       }
-      
+
       useEffect(() => {
         (async () => {
           let hasPermission = await requestLocationPermissions();
@@ -49,7 +49,7 @@
                   latitude: currentLocation.latitude,
                   longitude: currentLocation.longitude,
                 }}
-                title="Your Location"
+                title="User Location"
               />
             </MapView>
           )}
